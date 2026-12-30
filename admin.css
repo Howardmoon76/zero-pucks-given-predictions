@@ -1,0 +1,108 @@
+/* Admin only. Other pages and shared branding are unchanged. */
+.zpg-admin [hidden] { display:none !important; }
+.zpg-admin .admin-hero { border-bottom:3px solid var(--red); background:linear-gradient(90deg,#080f1e 0%,rgba(8,15,30,.97) 28%,rgba(8,15,30,.8) 52%,rgba(8,15,30,.22) 100%),url('images/rink-banner.png') right 62% / cover no-repeat; }
+.zpg-admin .admin-hero-inner { max-width:1600px; margin:auto; padding:38px 4% 32px; }
+.zpg-admin .admin-hero h1 { font:900 clamp(36px,5vw,71px)/1.02 "Arial Black",Impact,Arial,sans-serif; letter-spacing:-1.6px; color:white; }
+.zpg-admin .admin-hero p { color:var(--cream); margin-top:12px; font-size:clamp(16px,2vw,24px); font-weight:750; }
+.zpg-admin .admin-hero-rule { background:var(--red); height:4px; width:110px; margin-top:18px; }
+.zpg-admin .admin-content { max-width:1500px; margin:0 auto; padding:25px 4% 14px; }
+.zpg-admin .admin-access { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:15px; }
+.zpg-admin .admin-access p { font-size:14px; font-weight:750; color:var(--muted); line-height:1.4; }
+.zpg-admin .admin-access p.granted { color:#b6f5d2; }
+.zpg-admin .admin-access-actions { display:flex; flex-wrap:wrap; gap:8px; }
+.zpg-admin .admin-button { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:9px 14px; border:1px solid; border-radius:6px; font-size:14px; font-weight:800; line-height:1.25; color:white; text-align:center; }
+.zpg-admin .admin-button.primary-action { background:var(--red); border-color:var(--red); }
+.zpg-admin .admin-button.primary-action:not(:disabled):hover { background:var(--red-hover); }
+.zpg-admin .admin-button.outline { background:transparent; color:var(--cream); border-color:#758398; }
+.zpg-admin .admin-button.outline:not(:disabled):hover { background:#263a53; }
+.zpg-admin .admin-button:disabled { opacity:.48; cursor:default; }
+.zpg-admin .admin-button.small { font-size:12px; padding:7px 10px; min-height:34px; }
+.zpg-admin .admin-notice { padding:13px 15px; margin-bottom:15px; color:#f5dec2; background:#302519; border:1px solid #8e6940; border-radius:7px; font-size:14px; line-height:1.45; }
+.zpg-admin .admin-notice.success { color:#b6f5d2; background:#173d34; border-color:#39876d; }
+.zpg-admin .admin-notice.error { color:#ffcbd4; background:#452634; border-color:#975267; }
+.zpg-admin .admin-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:12px 7px; background:var(--red); border:1px solid var(--cream); border-radius:8px; margin-bottom:17px; }
+.zpg-admin .admin-stat { display:flex; align-items:center; justify-content:center; gap:10px; padding:7px 10px; min-width:0; line-height:1.2; }
+.zpg-admin .admin-stat + .admin-stat { border-left:1px solid rgba(246,241,232,.65); }
+.zpg-admin .admin-stat strong { font-size:clamp(24px,3vw,36px); font-weight:900; }
+.zpg-admin .admin-stat span { font-size:clamp(11px,1.3vw,16px); font-weight:700; }
+.zpg-admin .admin-toolbar { background:var(--panel); border:1px solid #526178; border-radius:10px; overflow:hidden; margin-bottom:16px; }
+.zpg-admin .admin-filters { padding:13px 17px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.7fr) minmax(0,1.3fr); gap:13px; }
+.zpg-admin .admin-filters label,.zpg-admin .reschedule-fields label { display:flex; flex-direction:column; gap:6px; min-width:0; color:var(--muted); font-size:12px; font-weight:700; }
+.zpg-admin .admin-filters select,.zpg-admin .admin-filters input,.zpg-admin .reschedule-fields input { min-width:0; width:100%; min-height:40px; padding:8px 10px; background:#091323; color:var(--cream); border:1px solid #617088; border-radius:6px; font:inherit; font-size:15px; color-scheme:dark; }
+.zpg-admin .admin-filters input::placeholder { color:#a7b3c5; }
+.zpg-admin .admin-tabs { display:flex; flex-wrap:wrap; gap:6px; padding:10px 12px; background:#091323; border-top:1px solid var(--soft-line); }
+.zpg-admin .admin-tab { background:transparent; color:var(--muted); font-size:14px; padding:10px 14px; border-radius:5px; font-weight:800; }
+.zpg-admin .admin-tab:hover { background:#263a53; color:white; }
+.zpg-admin .admin-tab.selected { color:white; background:var(--red); }
+.zpg-admin .admin-panel { background:var(--panel-deep); border:1px solid var(--cream); border-radius:10px; overflow:hidden; }
+.zpg-admin .admin-panel-title { background:var(--panel); padding:14px 18px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+.zpg-admin .admin-panel h2,.zpg-admin .admin-scoring-panel h2 { font-size:clamp(22px,2.4vw,30px); line-height:1.15; font-weight:900; }
+.zpg-admin .admin-panel-title span { font-size:13px; color:var(--muted); font-weight:700; }
+.zpg-admin .admin-view-help { font-size:13px; color:var(--muted); line-height:1.4; padding:10px 18px; border-top:1px solid var(--soft-line); }
+.zpg-admin .admin-date { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:9px 18px; background:var(--cream); color:var(--navy); font-size:17px; font-weight:900; }
+.zpg-admin .admin-date span { font-size:12px; font-weight:700; }
+.zpg-admin .admin-match { padding:14px 18px; border-bottom:1px solid var(--soft-line); }
+.zpg-admin .admin-match:nth-child(odd) { background:#111f33; }
+.zpg-admin .admin-match-main { display:grid; grid-template-columns: minmax(84px,.6fr) minmax(0,1.3fr) minmax(128px, .7fr) minmax(0,1.3fr) minmax(152px, .95fr); align-items:center; gap:11px; }
+.zpg-admin .admin-match-meta { display:flex; flex-direction:column; gap:5px; align-items:flex-start; }
+.zpg-admin .admin-match-meta time { font-size:18px; font-weight:900; color:var(--cream); }
+.zpg-admin .admin-match-meta span { font-size:11px; color:var(--muted); line-height:1.3; }
+.zpg-admin .admin-team { font-size:clamp(15px,1.65vw,20px); font-weight:800; line-height:1.25; overflow-wrap:anywhere; }
+.zpg-admin .admin-team.home { text-align:left; }
+.zpg-admin .admin-team.away { text-align:right; }
+.zpg-admin .admin-scorebox { display:flex; align-items:center; justify-content:center; gap:8px; }
+.zpg-admin .admin-score { width:48%; min-width:0; max-width:64px; height:45px; font-size:22px; background:var(--cream); color:var(--navy); border:1px solid #bcc4d3; border-radius:6px; text-align:center; font-weight:900; appearance:textfield; padding:4px; }
+.zpg-admin .admin-score::-webkit-inner-spin-button,.zpg-admin .admin-score::-webkit-outer-spin-button { appearance:none; margin:0; }
+.zpg-admin .admin-score::placeholder { font-size:18px; color:#808a99; font-weight:400; }
+.zpg-admin .admin-vs { font-weight:800; font-size:16px; color:var(--muted); }
+.zpg-admin .admin-scorebox .pending-score { color:var(--muted); font-size:12px; font-weight:700; line-height:1.3; text-align:center; }
+.zpg-admin .admin-row-action { display:flex; flex-direction:column; align-items:stretch; gap:5px; }
+.zpg-admin .row-caption { color:var(--muted); text-align:center; font-size:11px; line-height:1.3; }
+.zpg-admin .row-caption.warn { color:#f5dec2; }
+.zpg-admin .admin-row-secondary { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+.zpg-admin .admin-row-secondary .mini-status { font-size:12px; color:var(--muted); flex:1; min-width:100px; }
+.zpg-admin .admin-row-secondary .mini-status.warn { color:#f5dec2; }
+.zpg-admin .reschedule-fields { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.7fr) auto; gap:10px; padding:12px 0 3px; align-items:end; }
+.zpg-admin .reschedule-note { font-size:12px; line-height:1.4; color:var(--muted); grid-column:1/-1; }
+.zpg-admin .admin-pages { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:13px 18px; font-size:13px; color:var(--muted); }
+.zpg-admin .admin-empty { padding:30px 18px; color:var(--muted); font-size:15px; text-align:center; line-height:1.45; }
+.zpg-admin .admin-scoring-panel { display:flex; gap:15px; align-items:center; justify-content:space-between; border:1px solid #526178; border-radius:9px; background:var(--panel); padding:16px 18px; margin-top:16px; }
+.zpg-admin .admin-scoring-panel p { margin-top:8px; color:var(--muted); font-size:13px; line-height:1.4; }
+.zpg-admin .admin-scoring-panel #auditDetails:empty { display:none; }
+.zpg-admin .admin-scoring-panel button { flex-shrink:0; }
+.zpg-admin .admin-bottom { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:15px 0 9px; }
+@media(max-width:850px) {
+  .zpg-admin .admin-match-main { grid-template-columns:72px minmax(0,1fr) minmax(96px,.6fr) minmax(0,1fr) minmax(115px,.75fr); gap:7px; }
+  .zpg-admin .admin-match { padding:12px; }
+  .zpg-admin .admin-score { height:41px; font-size:20px; }
+  .zpg-admin .admin-row-action .admin-button { padding:8px 5px; font-size:12px; }
+}
+@media(max-width:620px) {
+  .zpg-admin .admin-hero-inner { padding:26px 4% 23px; }
+  .zpg-admin .admin-hero h1 { font-size:clamp(31px,8.5vw,46px); letter-spacing:-1px; }
+  .zpg-admin .admin-hero p { font-size:16px; margin-top:9px; }
+  .zpg-admin .admin-hero-rule { margin-top:12px; }
+  .zpg-admin .admin-content { padding:16px 4% 12px; }
+  .zpg-admin .admin-summary { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 0; }
+  .zpg-admin .admin-stat { flex-direction:column; gap:5px; text-align:center; padding:5px; }
+  .zpg-admin .admin-stat strong { font-size:26px; }
+  .zpg-admin .admin-stat span { font-size:12px; }
+  .zpg-admin .admin-stat:nth-child(3) { border-left:0; }
+  .zpg-admin .admin-filters { padding:12px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .zpg-admin .admin-filters .team-search { grid-column:1/-1; }
+  .zpg-admin .admin-tabs { padding:8px; gap:4px; }
+  .zpg-admin .admin-tab { padding:9px 8px; font-size:12px; }
+  .zpg-admin .admin-panel-title,.zpg-admin .admin-view-help,.zpg-admin .admin-date { padding-inline:12px; }
+  .zpg-admin .admin-match-main { grid-template-columns:minmax(0,1fr) 100px minmax(0,1fr); grid-template-areas:"meta meta meta" "home score away" "action action action"; gap:9px; }
+  .zpg-admin .admin-match-meta { grid-area:meta; flex-direction:row; align-items:baseline; }
+  .zpg-admin .admin-match-meta time { font-size:15px; }
+  .zpg-admin .admin-team.home { grid-area:home; }
+  .zpg-admin .admin-team.away { grid-area:away; }
+  .zpg-admin .admin-scorebox { grid-area:score; gap:5px; }
+  .zpg-admin .admin-row-action { grid-area:action; }
+  .zpg-admin .admin-score { height:40px; font-size:19px; }
+  .zpg-admin .admin-team { font-size:14px; }
+  .zpg-admin .reschedule-fields { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .zpg-admin .reschedule-fields button { grid-column:1/-1; }
+  .zpg-admin .admin-scoring-panel { flex-direction:column; align-items:stretch; padding:14px 12px; }
+}

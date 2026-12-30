@@ -1,0 +1,46 @@
+/* Shared profile control and matching native dialog. */
+.zpg-home .zpg-profile-button {
+  background: transparent; color: var(--cream); border: 0;
+  display: flex; flex-direction: column; align-items: flex-start;
+  gap: 2px; min-width: 0; max-width: 115px; padding: 3px 4px;
+  font-size: 13px; font-weight: 700; text-align: left; cursor: pointer;
+}
+.zpg-home .zpg-profile-button[hidden], .zpg-home #userStatus[hidden] { display: none !important; }
+.zpg-home .zpg-profile-button:hover { background: #23324a; }
+.profile-button-label { color: #b8c4d3; font-size: 10px; text-decoration: underline; text-underline-offset: 2px; }
+.profile-button-name { max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.zpg-home .zpg-profile-dialog {
+  box-sizing: border-box; position: fixed; inset: 0; margin: auto;
+  width: min(440px, calc(100vw - 28px)); max-height: calc(100dvh - 28px);
+  overflow: auto; padding: 28px; border: 1px solid #c9cfdb; border-top: 4px solid #b5002d;
+  border-radius: 12px; background: #101d30; color: #f6f1e8; text-align: left;
+  box-shadow: 0 18px 64px #0009;
+}
+.zpg-profile-dialog::backdrop { background: rgba(3,8,16,.8); }
+.zpg-profile-dialog form { display: block; position: relative; }
+.zpg-profile-dialog h2 { font-size: 28px; font-weight: 900; padding-right: 35px; margin: 0 0 10px; }
+.zpg-profile-dialog p { line-height: 1.45; }
+.zpg-profile-dialog .profile-intro { color: #e4e6ed; font-size: 16px; margin: 0 0 20px; }
+.zpg-profile-dialog label { display: block; font-size: 14px; font-weight: 800; margin: 0 0 7px; }
+.zpg-profile-dialog input {
+  width: 100%; min-height: 46px; border: 1px solid #aeb8c6; border-radius: 7px;
+  padding: 10px 12px; background: #f6f1e8; color: #101d30; font-size: 17px;
+}
+.zpg-profile-dialog .profile-help { color: #c4cedc; font-size: 13px; margin: 8px 0 16px; }
+.zpg-profile-dialog .profile-message { color: #c4cedc; font-size: 14px; font-weight: 700; min-height: 22px; margin: 0 0 10px; }
+.zpg-profile-dialog .profile-message[data-kind="success"] { color: #80e5a0; }
+.zpg-profile-dialog .profile-message[data-kind="error"] { color: #ffb6b6; }
+.zpg-profile-dialog .profile-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+.zpg-profile-dialog .profile-actions button { min-height: 44px; padding: 10px 18px; border-radius: 7px; font-weight: 800; font-size: 15px; }
+.zpg-profile-dialog .profile-save { background: #b5002d; color: white; border: 1px solid #e34b6f; }
+.zpg-profile-dialog .profile-save:not(:disabled):hover { background: #d4133d; }
+.zpg-profile-dialog .profile-cancel { background: transparent; color: #f6f1e8; border: 1px solid #aeb8c6; }
+.zpg-profile-dialog .profile-cancel:hover { background: #263449; }
+.zpg-profile-dialog .profile-close { position: absolute; right: -9px; top: -10px; background: transparent; color: white; padding: 7px 11px; font-size: 27px; line-height: 1; }
+.zpg-profile-dialog .profile-close:hover { background: #263449; }
+.zpg-profile-dialog button:disabled, .zpg-profile-dialog input:disabled { opacity: .6; cursor: not-allowed; }
+@media (max-width: 600px) {
+  .zpg-home .zpg-profile-button { max-width: 81px; align-items: flex-end; text-align: right; padding: 1px 3px; font-size: 11px; }
+  .profile-button-label { font-size: 10px; }
+  .zpg-home .zpg-profile-dialog { padding: 22px; }
+}

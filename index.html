@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#091323">
+  <meta name="description" content="Predict the scores in NIHL 2 South, follow the results and climb the Zero Pucks Given leaderboard.">
+  <title>Zero Pucks Given | Predictions</title>
+  <link rel="icon" type="image/jpeg" href="images/zpg-logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body class="zpg-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html" aria-label="Zero Pucks Given Predictions home">
+        <img class="brand-logo" src="images/zpg-logo.jpg" alt="Zero Pucks Given podcast" width="78" height="78">
+        <span class="brand-type">
+          <strong>ZERO PUCKS GIVEN</strong>
+          <span class="brand-sub">PREDICTIONS</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-active" href="index.html" aria-current="page">Home</a>
+        <a href="games.html">Upcoming Games</a>
+        <a href="results.html">Results</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="how-to-play.html">How to Play</a>
+      </nav>
+      <div class="header-account">
+        <span class="account-name" id="userStatus" aria-live="polite">Guest</span>
+        <button id="signInBtn" class="account-button" type="button">Sign In</button>
+        <button id="signOutBtn" class="account-button" type="button" style="display: none;">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-picture" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">PREDICT THE SCORE.</h1>
+          <p class="hero-subtitle">The NIHL 2 South prediction game</p>
+          <div class="season-label"><span id="seasonLabel">2026/27 SEASON</span></div>
+          <div class="hero-actions">
+            <a href="games.html" class="zpg-button primary">Make predictions</a>
+            <a href="leaderboard.html" class="zpg-button secondary">View leaderboard</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Prediction statistics">
+      <div class="stats-inner">
+        <div class="stat">
+          <span id="statFixtures" class="stat-number">—</span>
+          <span>Upcoming fixtures</span>
+        </div>
+        <div class="stat">
+          <span id="statPredictions" class="stat-number">—</span>
+          <span id="statPredictionLabel">Your predictions</span>
+        </div>
+        <div class="stat">
+          <span id="statPoints" class="stat-number">—</span>
+          <span>Your points</span>
+        </div>
+      </div>
+    </section>
+    <p id="dashboardMessage" class="dashboard-message" hidden aria-live="polite"></p>
+
+    <div class="dashboard-grid">
+      <section class="dashboard-panel upcoming-panel" aria-labelledby="upcoming-title">
+        <div class="panel-heading">
+          <h2 id="upcoming-title">Upcoming games</h2>
+          <span id="weekLabel" class="week-label">Loading…</span>
+        </div>
+        <div id="homeFixtures" class="home-fixtures" aria-live="polite">
+          <p class="empty-message">Loading fixtures…</p>
+        </div>
+        <div class="panel-footer">
+          <a class="panel-link" href="games.html">View all upcoming games <span aria-hidden="true">›</span></a>
+        </div>
+      </section>
+      <section class="dashboard-panel leaderboard-panel" aria-labelledby="leaderboard-title">
+        <div class="panel-heading">
+          <h2 id="leaderboard-title">Leaderboard</h2>
+        </div>
+        <table class="mini-leaderboard">
+          <thead><tr><th scope="col">Pos</th><th scope="col">Player</th><th scope="col">Points</th></tr></thead>
+          <tbody id="homeLeaderboard">
+            <tr><td colspan="3" class="empty-message">Loading standings…</td></tr>
+          </tbody>
+        </table>
+        <div class="panel-footer">
+          <a class="panel-link" href="leaderboard.html">View full leaderboard <span aria-hidden="true">›</span></a>
+        </div>
+      </section>
+      <div class="results-jump"><a class="panel-link" href="results.html">Latest results <span aria-hidden="true">›</span></a></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Zero Pucks Given Predictions</span>
+    <span>NIHL 2 South · All face-off times in UK time</span>
+  </footer>
+
+  <!-- Existing account flow, IDs and authentication module are unchanged. -->
+  <div id="signInModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="signInTitle">
+    <div class="modal-box">
+      <button id="closeModal" class="close-btn" type="button" aria-label="Close sign-in">×</button>
+      <h2 id="signInTitle">Sign In</h2>
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="Email address" autocomplete="email">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password">
+      <button id="emailSignInBtn" type="button">Sign In</button>
+      <button id="registerBtn" type="button">Create Account</button>
+      <p class="or">or</p>
+      <button id="googleSignInBtn" type="button">Sign in with Google</button>
+    </div>
+  </div>
+
+  <noscript><p class="dashboard-message">Enable JavaScript to load your fixtures and predictions.</p></noscript>
+  <script type="module" src="home.js"></script>
+</body>
+</html>

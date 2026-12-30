@@ -1,0 +1,56 @@
+/* Import page only; the admin and public pages use their existing styles. */
+.zpg-import .import-upload { margin-bottom:18px; border:1px solid var(--cream); border-radius:10px; background:var(--panel); overflow:hidden; }
+.zpg-import .import-upload-header { padding:18px; }
+.zpg-import .import-upload h2 { font-size:clamp(23px,2.4vw,30px); font-weight:900; }
+.zpg-import .import-upload p { font-size:14px; color:var(--muted); line-height:1.5; margin-top:8px; }
+.zpg-import .import-file-controls { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:13px; padding:0 18px 17px; }
+.zpg-import .import-file-controls label,.zpg-import .import-toolbar label { min-width:0; display:flex; flex-direction:column; gap:6px; color:var(--muted); font-weight:700; font-size:12px; }
+.zpg-import .import-file-controls input { width:100%; min-width:0; background:#091323; color:var(--cream); border:1px solid #617088; border-radius:7px; padding:9px; font-size:14px; }
+.zpg-import .import-file-controls input::file-selector-button { color:var(--navy); background:var(--cream); border:0; border-radius:4px; padding:8px 13px; font-weight:800; margin-right:12px; cursor:pointer; }
+.zpg-import .import-file-controls button { min-height:50px; }
+.zpg-import .import-format { padding:12px 18px; background:var(--panel-deep); border-top:1px solid var(--soft-line); }
+.zpg-import .import-format summary { color:var(--cream); font-size:14px; font-weight:800; cursor:pointer; }
+.zpg-import .import-format code { overflow-wrap:anywhere; color:#f6f1e8; }
+.zpg-import .import-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:12px 7px; background:var(--red); border:1px solid var(--cream); border-radius:8px; margin-bottom:17px; }
+.zpg-import .import-stat { display:flex; align-items:center; justify-content:center; gap:10px; padding:7px 10px; min-width:0; line-height:1.2; }
+.zpg-import .import-stat + .import-stat { border-left:1px solid rgba(246,241,232,.65); }
+.zpg-import .import-stat strong { font-size:clamp(24px,3vw,36px); font-weight:900; font-variant-numeric:tabular-nums; }
+.zpg-import .import-stat span { font-size:clamp(11px,1.3vw,16px); font-weight:700; }
+.zpg-import .import-toolbar { display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:10px; border-top:1px solid var(--soft-line); padding:12px 18px; }
+.zpg-import .import-toolbar select { min-width:170px; min-height:39px; padding:8px 10px; background:#091323; color:var(--cream); border:1px solid #617088; border-radius:6px; font:inherit; font-size:14px; color-scheme:dark; }
+.zpg-import .import-selection-buttons { display:flex; gap:7px; flex-wrap:wrap; }
+.zpg-import .import-row { display:grid; grid-template-columns:34px minmax(110px,.72fr) minmax(0,1.6fr) minmax(165px,1.25fr); gap:13px; align-items:center; padding:13px 18px; border-top:1px solid var(--soft-line); }
+.zpg-import .import-row:nth-child(even) { background:#111f33; }
+.zpg-import .import-row .check-cell { display:flex; justify-content:center; }
+.zpg-import .row-check { width:21px; height:21px; accent-color:#b5002d; cursor:pointer; }
+.zpg-import .import-row .import-date,.zpg-import .import-row .import-teams,.zpg-import .import-row .import-state { display:flex; flex-direction:column; align-items:flex-start; min-width:0; gap:5px; }
+.zpg-import .import-row strong { color:var(--cream); font-size:15px; line-height:1.35; overflow-wrap:anywhere; }
+.zpg-import .import-row small { color:var(--muted); font-size:12px; line-height:1.35; overflow-wrap:anywhere; }
+.zpg-import .row-state { border:1px solid; border-radius:4px; padding:4px 8px; font-size:12px; font-weight:800; }
+.zpg-import .row-state.new { color:#b6f5d2; background:#173d34; border-color:#39876d; }
+.zpg-import .row-state.review { color:#ffe2b7; background:#302519; border-color:#987441; }
+.zpg-import .row-state.skip { color:#c6d9f0; background:#203b5a; border-color:#5279ad; }
+.zpg-import .row-state.invalid { color:#ffccd3; background:#452634; border-color:#975267; }
+.zpg-import .import-commit { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding:14px 18px; border-top:1px solid var(--soft-line); background:var(--panel); }
+.zpg-import .import-commit strong { font-size:18px; color:var(--cream); }
+.zpg-import .import-commit p { font-size:12px; color:var(--muted); line-height:1.4; margin-top:5px; }
+@media(max-width:620px){
+  .zpg-import .import-upload-header{padding:14px;}
+  .zpg-import .import-file-controls{grid-template-columns:1fr;padding:0 14px 14px;}
+  .zpg-import .import-format{padding:12px 14px;}
+  .zpg-import .import-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 0;}
+  .zpg-import .import-stat{flex-direction:column;gap:4px;text-align:center;padding:5px;}
+  .zpg-import .import-stat:nth-child(3){border-left:0;}
+  .zpg-import .import-stat strong{font-size:26px;}
+  .zpg-import .import-stat span{font-size:12px;}
+  .zpg-import .import-toolbar{padding:10px 12px;}
+  .zpg-import .import-row{padding:11px 12px;gap:8px;grid-template-columns:24px minmax(0,1fr) minmax(0,1fr);grid-template-areas:"check date state" ". teams teams";}
+  .zpg-import .import-row .check-cell{grid-area:check;}
+  .zpg-import .import-row .import-date{grid-area:date;}
+  .zpg-import .import-row .import-teams{grid-area:teams;}
+  .zpg-import .import-row .import-state{grid-area:state;}
+  .zpg-import .import-row strong{font-size:14px;}
+  .zpg-import .import-row small{font-size:11px;}
+  .zpg-import .import-commit{padding:12px;}
+  .zpg-import .import-commit button{width:100%;}
+}

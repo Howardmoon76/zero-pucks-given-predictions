@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#091323">
+  <title>Results | Zero Pucks Given Predictions</title>
+  <link rel="icon" type="image/jpeg" href="images/zpg-logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="results.css">
+</head>
+<body class="zpg-home zpg-results">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html" aria-label="Zero Pucks Given Predictions home">
+        <img class="brand-logo" src="images/zpg-logo.jpg" alt="Zero Pucks Given podcast" width="78" height="78">
+        <span class="brand-type">
+          <strong>ZERO PUCKS GIVEN</strong>
+          <span class="brand-sub">PREDICTIONS</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="games.html">Upcoming Games</a>
+        <a class="nav-active" href="results.html" aria-current="page">Results</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="how-to-play.html">How to Play</a>
+      </nav>
+      <div class="header-account">
+        <span class="account-name" id="userStatus" aria-live="polite">Guest</span>
+        <button id="signInBtn" class="account-button" type="button">Sign In</button>
+        <button id="signOutBtn" class="account-button" type="button" style="display: none;">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="results-hero" aria-labelledby="results-title">
+      <div class="results-hero-inner">
+        <h1 id="results-title">RESULTS.</h1>
+        <p>NIHL 2 South <span>·</span> 2026/27 season</p>
+        <div class="results-hero-rule" aria-hidden="true"></div>
+      </div>
+    </section>
+    <div class="results-content">
+      <section class="results-toolbar" aria-label="Choose result dates">
+        <div class="results-toolbar-top">
+          <div class="results-view" aria-label="Results view">
+            <button type="button" class="view-button selected" id="weekView" aria-pressed="true">By week</button>
+            <button type="button" class="view-button" id="allView" aria-pressed="false">All results</button>
+          </div>
+          <div class="results-key" aria-label="Prediction scoring">
+            <span class="key-item"><strong class="point-colour exact">3</strong> Exact</span>
+            <span class="key-item"><strong class="point-colour outcome">1</strong> Correct outcome</span>
+            <span class="key-item"><strong class="point-colour missed">0</strong> Incorrect</span>
+          </div>
+        </div>
+        <div class="results-week-nav" id="weekNav">
+          <button type="button" class="week-arrow" id="prevWeek" disabled aria-label="Previous results week"><span aria-hidden="true">‹</span> <span>Previous</span></button>
+          <div class="results-week-title">
+            <h2 id="dateRange">Loading results…</h2>
+            <button type="button" class="text-button" id="latestWeek" hidden>Back to latest results</button>
+          </div>
+          <button type="button" class="week-arrow" id="nextWeek" disabled aria-label="Next results week"><span>Next</span> <span aria-hidden="true">›</span></button>
+        </div>
+        <div class="results-all-title" id="allTitle" hidden><h2>All results · Latest first</h2></div>
+        <div class="results-stats" aria-label="Statistics for the selected results">
+          <div class="result-stat"><strong id="statGames">—</strong><span>Finished games</span></div>
+          <div class="result-stat"><strong id="statScored">—</strong><span>Your predictions scored</span></div>
+          <div class="result-stat"><strong id="statPoints">—</strong><span>Your points earned</span></div>
+        </div>
+      </section>
+      <p class="results-instructions" id="resultsInstructions">Your points are shown once the result has been scored.</p>
+      <div id="resultsNotice" class="results-notice" hidden role="status"></div>
+      <div id="resultsList" aria-busy="true"><div class="results-empty">Loading results…</div></div>
+      <div class="results-bottom"><a class="panel-link" href="games.html"><span aria-hidden="true">‹</span> Upcoming games</a><a class="panel-link" href="leaderboard.html">View leaderboard <span aria-hidden="true">›</span></a></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Zero Pucks Given Predictions</span>
+    <span>NIHL 2 South · All face-off times in UK time</span>
+  </footer>
+
+  <!-- Existing account flow, IDs and authentication module are unchanged. -->
+  <div id="signInModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="signInTitle">
+    <div class="modal-box">
+      <button id="closeModal" class="close-btn" type="button" aria-label="Close sign-in">×</button>
+      <h2 id="signInTitle">Sign In</h2>
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="Email address" autocomplete="email">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password">
+      <button id="emailSignInBtn" type="button">Sign In</button>
+      <button id="registerBtn" type="button">Create Account</button>
+      <p class="or">or</p>
+      <button id="googleSignInBtn" type="button">Sign in with Google</button>
+    </div>
+  </div>
+
+
+  <noscript><p class="results-notice">Enable JavaScript to load match results.</p></noscript>
+  <script type="module" src="results.js"></script>
+</body>
+</html>

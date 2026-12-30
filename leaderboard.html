@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#091323">
+  <title>Leaderboard | Zero Pucks Given Predictions</title>
+  <link rel="icon" type="image/jpeg" href="images/zpg-logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="leaderboard.css">
+</head>
+<body class="zpg-home zpg-leaderboard">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html" aria-label="Zero Pucks Given Predictions home">
+        <img class="brand-logo" src="images/zpg-logo.jpg" alt="Zero Pucks Given podcast" width="78" height="78">
+        <span class="brand-type">
+          <strong>ZERO PUCKS GIVEN</strong>
+          <span class="brand-sub">PREDICTIONS</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="games.html">Upcoming Games</a>
+        <a href="results.html">Results</a>
+        <a class="nav-active" href="leaderboard.html" aria-current="page">Leaderboard</a>
+        <a href="how-to-play.html">How to Play</a>
+      </nav>
+      <div class="header-account">
+        <span class="account-name" id="userStatus" aria-live="polite">Guest</span>
+        <button id="signInBtn" class="account-button" type="button">Sign In</button>
+        <button id="signOutBtn" class="account-button" type="button" style="display: none;">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="leaderboard-hero" aria-labelledby="leaderboard-title">
+      <div class="leaderboard-hero-inner">
+        <h1 id="leaderboard-title">LEADERBOARD.</h1>
+        <p>Overall competition standings</p>
+        <div class="leaderboard-hero-rule" aria-hidden="true"></div>
+      </div>
+    </section>
+    <div class="leaderboard-content">
+      <section class="my-standing" aria-label="Your competition standing">
+        <div class="standing-title">
+          <h2>Your standing</h2>
+          <div class="standing-action">
+            <button type="button" class="standing-button" id="findMeBtn" hidden>Find me in the table <span aria-hidden="true">↓</span></button>
+            <button type="button" class="standing-button" id="boardSignIn" hidden>Sign in</button>
+            <a href="games.html" class="standing-button" id="startPredicting" hidden>Make predictions <span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+        <div class="standing-stats">
+          <div class="standing-stat"><strong id="myRank">—</strong><span>Your position</span></div>
+          <div class="standing-stat"><strong id="myScored">—</strong><span>Predictions scored</span></div>
+          <div class="standing-stat"><strong id="myPoints">—</strong><span>Total points</span></div>
+        </div>
+        <p id="standingMessage" class="standing-message" hidden></p>
+      </section>
+
+      <section class="league-panel" aria-labelledby="standings-title">
+        <div class="league-panel-heading">
+          <div class="league-title">
+            <h2 id="standings-title">League table</h2>
+            <span class="league-count" id="playerCount">Loading standings…</span>
+          </div>
+          <div class="league-search">
+            <label for="playerSearch">Find a player</label>
+            <input id="playerSearch" type="search" placeholder="Search name" autocomplete="off" disabled>
+          </div>
+        </div>
+        <table class="league-table" aria-label="Competition rankings">
+          <thead>
+            <tr>
+              <th class="rank-col" scope="col">Pos</th>
+              <th class="name-col" scope="col">Player</th>
+              <th class="scored-col" scope="col"><span class="desktop-label">Predictions scored</span><span class="mobile-label">Scored</span></th>
+              <th class="points-col" scope="col">Points</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody" aria-busy="true">
+            <tr><td class="league-empty" colspan="4">Loading leaderboard…</td></tr>
+          </tbody>
+        </table>
+        <div class="league-panel-footer">
+          <div id="leaderboardStatus" role="status">Loading leaderboard…</div>
+          <button type="button" id="refreshLeaderboard" class="refresh-button">Refresh standings</button>
+        </div>
+      </section>
+
+      <p class="league-instructions">Ranked by total awarded points; equal totals are ordered by player name. The table includes all scored predictions in the existing competition.</p>
+      <div class="leaderboard-bottom"><a class="panel-link" href="results.html"><span aria-hidden="true">‹</span> View results</a><a class="panel-link" href="games.html">Make predictions <span aria-hidden="true">›</span></a></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Zero Pucks Given Predictions</span>
+    <span>Overall competition standings</span>
+  </footer>
+
+  <!-- Existing account flow, IDs and authentication module are unchanged. -->
+  <div id="signInModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="signInTitle">
+    <div class="modal-box">
+      <button id="closeModal" class="close-btn" type="button" aria-label="Close sign-in">×</button>
+      <h2 id="signInTitle">Sign In</h2>
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="Email address" autocomplete="email">
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password">
+      <button id="emailSignInBtn" type="button">Sign In</button>
+      <button id="registerBtn" type="button">Create Account</button>
+      <p class="or">or</p>
+      <button id="googleSignInBtn" type="button">Sign in with Google</button>
+    </div>
+  </div>
+
+
+  <noscript><p class="standing-message">Enable JavaScript to load the leaderboard.</p></noscript>
+  <script type="module" src="leaderboard.js"></script>
+</body>
+</html>

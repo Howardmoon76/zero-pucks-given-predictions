@@ -1,0 +1,55 @@
+/* Guide page, using the existing ZPG palette and rink banner. */
+.zpg-guide .guide-hero {
+  isolation: isolate;
+  background: linear-gradient(90deg, #080f1e 5%, rgba(8,15,30,.95) 35%, rgba(8,15,30,.68) 68%, rgba(8,15,30,.34)), url('images/rink-banner.png') center 62% / cover no-repeat;
+  border-bottom: 3px solid var(--red);
+}
+.zpg-guide .guide-hero-inner, .zpg-guide .guide-content { max-width: 1440px; margin: auto; padding-inline: 4%; }
+.zpg-guide .guide-hero-inner { padding-block: 36px 31px; }
+.zpg-guide .guide-hero h1 { font: 900 clamp(36px,6vw,76px)/1.04 "Arial Black", Impact, Arial, sans-serif; letter-spacing: -1.6px; color: #fff; }
+.zpg-guide .guide-hero p { font-size: clamp(17px,2.1vw,25px); font-weight: 700; margin-top: 9px; }
+.zpg-guide .guide-hero-rule { margin-top: 19px; width: 104px; height: 5px; background: var(--red); }
+.zpg-guide .guide-content { display: grid; gap: 22px; padding-block: 24px 30px; }
+.zpg-guide .guide-section { border: 1px solid #8997aa; border-radius: 12px; padding: 24px; background: linear-gradient(115deg,#101d30,#12233b); }
+.zpg-guide .guide-section h2 { font-size: clamp(23px,3vw,32px); line-height: 1.15; font-weight: 900; margin-bottom: 20px; }
+.zpg-guide .guide-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; padding: 0; margin: 0; list-style: none; }
+.zpg-guide .guide-steps li, .zpg-guide .guide-points { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--soft-line); background: var(--panel-deep); border-radius: 8px; padding: 20px; }
+.zpg-guide .guide-step-number { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 5px; background: var(--red); color: white; font-size: 19px; font-weight: 900; margin-bottom: 14px; }
+.zpg-guide h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.2; color: var(--cream); }
+.zpg-guide .guide-section p { color: var(--muted); line-height: 1.55; font-size: 15px; }
+.zpg-guide .guide-link { margin-top: auto; padding-top: 16px; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.zpg-guide .guide-link span, .zpg-guide .guide-actions a span { color: #ff657d; margin-left: 5px; }
+.zpg-guide .guide-example { background: var(--cream); color: var(--navy); display: grid; gap: 8px; text-align: center; padding: 16px; border-radius: 8px; margin-bottom: 15px; font-size: 14px; font-weight: 700; }
+.zpg-guide .guide-scoreboard { display: flex; justify-content: center; align-items: center; gap: clamp(12px,4vw,36px); font-size: 16px; }
+.zpg-guide .guide-scoreboard strong { font: 900 clamp(27px,4vw,42px)/1.05 "Arial Black",Arial,sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.zpg-guide .guide-points-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.zpg-guide .guide-points { border-top-width: 4px; }
+.zpg-guide .guide-points.exact { border-top-color: #6ed4a1; }
+.zpg-guide .guide-points.winner { border-top-color: #e7c576; }
+.zpg-guide .guide-points.missed { border-top-color: #a3aebd; }
+.zpg-guide .guide-points-total { display: flex; align-items: baseline; gap: 8px; margin-bottom: 13px; font-weight: 800; }
+.zpg-guide .guide-points-total strong { font-size: 42px; line-height: 1; }
+.zpg-guide .exact .guide-points-total { color: #6ed4a1; }
+.zpg-guide .winner .guide-points-total { color: #e7c576; }
+.zpg-guide .missed .guide-points-total { color: #b8c4d3; }
+.zpg-guide .guide-prediction { padding: 10px 12px; background: #1d2c43; border-radius: 5px; margin-bottom: 12px; }
+.zpg-guide .guide-prediction strong { margin-left: 5px; font-size: 18px; font-variant-numeric: tabular-nums; }
+.zpg-guide .guide-section .guide-note { padding-top: 16px; }
+.zpg-guide .guide-faq details { border-top: 1px solid var(--soft-line); padding: 14px 0; }
+.zpg-guide .guide-faq details:last-child { padding-bottom: 0; }
+.zpg-guide .guide-faq summary { cursor: pointer; font-size: 17px; font-weight: 800; line-height: 1.4; }
+.zpg-guide .guide-faq summary:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.zpg-guide .guide-faq details p { padding: 9px 0 0 18px; }
+.zpg-guide .guide-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.zpg-guide .guide-noscript { padding: 15px; }
+@media (max-width: 760px) {
+  .zpg-guide .guide-steps, .zpg-guide .guide-points-grid { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .zpg-guide .guide-section { padding: 18px; }
+  .zpg-guide .guide-content { gap: 16px; }
+  .zpg-guide .guide-hero-inner { padding-block: 27px 24px; }
+}
+@media (max-width: 480px) {
+  .zpg-guide .guide-steps li, .zpg-guide .guide-points { padding: 16px; }
+  .zpg-guide .guide-actions > a { flex: 1 1 100%; }
+  .zpg-guide .guide-hero h1 { letter-spacing: -.8px; }
+}
