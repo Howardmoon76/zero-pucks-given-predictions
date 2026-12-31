@@ -1,7 +1,6 @@
 import { installPlayerProfile } from "./player-profile.js";
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-analytics.js";
  import {getAuth,createUserWithEmailAndPassword,signInWithEmailAndPassword,onAuthStateChanged,signOut,GoogleAuthProvider,signInWithPopup} from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
 
 
@@ -9,22 +8,19 @@ import { installPlayerProfile } from "./player-profile.js";
   // https://firebase.google.com/docs/web/setup#available-libraries
 
   // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
   const firebaseConfig = {
     apiKey: "AIzaSyABEqaMPC0ecFisM5BqAd87WEUPPprO4GU",
     authDomain: "nihl-predictions.firebaseapp.com",
     projectId: "nihl-predictions",
     storageBucket: "nihl-predictions.firebasestorage.app",
     messagingSenderId: "15622975420",
-    appId: "1:15622975420:web:3ec4ffef73abdc444a85b9",
-    measurementId: "G-JC7DC4HF9F"
+    appId: "1:15622975420:web:3ec4ffef73abdc444a85b9"
   };
 
   // Initialize Firebase
   const app = initializeApp(firebaseConfig);
   const auth = getAuth(app);
   const googleProvider = new GoogleAuthProvider();
-  const analytics = getAnalytics(app);
 const signInBtn = document.getElementById("signInBtn");
 const signOutBtn = document.getElementById("signOutBtn");
 const signInModal = document.getElementById("signInModal");

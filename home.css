@@ -181,3 +181,25 @@
   .zpg-home .hero-actions { align-items: stretch; flex-direction: column; }
   .zpg-home .main-nav a { font-size: 10px; }
 }
+
+/* Privacy information and help with mobile sign-in. */
+.zpg-home .site-footer .footer-privacy,
+.zpg-home .modal-box .privacy-hint a {
+  color: var(--cream);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+.zpg-home .modal-box .signin-tip,
+.zpg-home .modal-box .privacy-hint {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 12px 0 0;
+}
+.zpg-home .modal-box .signin-tip {
+  padding: 11px 12px;
+  border: 1px solid var(--soft-line);
+  border-radius: 6px;
+  background: var(--panel-deep);
+}
